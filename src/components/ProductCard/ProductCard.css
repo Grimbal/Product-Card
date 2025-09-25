@@ -1,0 +1,105 @@
+.product-card {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #fff;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product-image-container {
+  position: relative;
+  aspect-ratio: 1 / 1;
+}
+
+.product-image {
+  inset: 15px;
+  position: absolute;
+  width: 90%;
+  height: 90%;
+  border-radius: 16px;
+  transition: transform 0.3s ease-in-out;
+}
+
+
+.product-info {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-family: 'system-ui', 'Segoe UI', Arial, sans-serif;
+  flex-grow: 1;
+}
+
+.product-name {
+  font-size: 17.6px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin: 0;
+}
+.product-year {
+  font-size: 17.6px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.product-category {
+  font-size: 14.4px;
+  color: #757575;
+  margin: 4px 0 0;
+}
+
+.product-price {
+  font-size: 17.6px;
+  font-weight: bold;
+  color: #1a1a1a;
+  margin-top: auto;
+}
+
+.add-button {
+  position: absolute;
+  bottom: 100px;
+  right: 16px;
+  background-color: #000000;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+  transition: background-color 0.2s ease, transform 0.3s ease;
+}
+
+.add-button:hover {
+  background-color: #6e6e6e;
+  transform: scale(1.1);
+}
+
+.add-icon {
+  font-size: 30px;
+  color: #ffffff;
+  line-height: 1;
+}
+
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.app-container > * {
+  margin: 12px;
+}
